@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+uploads/
+snapshots/
+audio/
+*.db
+*.log
